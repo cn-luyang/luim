@@ -1,7 +1,7 @@
-package cn.luim.boot.starter.idgen.dubbo;
+package cn.luim.boot.starter.id.dubbo;
 
 import cn.luim.boot.starter.base.model.Result;
-import cn.luim.boot.starter.idgen.dubbo.response.GetSegmentResponse;
+import cn.luim.boot.starter.id.dubbo.response.GetSegmentResponse;
 
 /**
  * 发号器远程服务

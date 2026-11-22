@@ -27,7 +27,7 @@
     </properties>
 
     <modules>
-        <module>luim-bom</module>
+        <module>dependencies</module>
         <module>luim-boot</module>
         <module>luim-support</module>
         <module>luim-gateway</module>
@@ -38,7 +38,7 @@
         <dependencies>
             <dependency>
                 <groupId>cn.luim</groupId>
-                <artifactId>luim-bom</artifactId>
+                <artifactId>dependencies</artifactId>
                 <version>${revision}</version>
                 <type>pom</type>
                 <scope>import</scope>

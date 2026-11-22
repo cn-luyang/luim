@@ -6,7 +6,7 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>cn.luim</groupId>
-    <artifactId>luim-bom</artifactId>
+    <artifactId>dependencies</artifactId>
     <version>${revision}</version>
     <packaging>pom</packaging>
 
@@ -118,7 +118,7 @@
             </dependency>
             <dependency>
                 <groupId>cn.luim</groupId>
-                <artifactId>luim-boot-starter-idgen</artifactId>
+                <artifactId>luim-boot-starter-id</artifactId>
                 <version>${revision}</version>
             </dependency>
             <dependency>

@@ -1,4 +1,4 @@
-package cn.luim.boot.starter.idgen.dubbo.response;
+package cn.luim.boot.starter.id.dubbo.response;
 
 import lombok.Getter;
 import lombok.Setter;
@@ -18,10 +18,7 @@ public class GetSegmentResponse implements Serializable {
 	@Serial
 	private static final long serialVersionUID = 1L;
 
-	/** ID 前缀（编入高位） */
-	private Integer idPrefix;
-	/** 号段起始（含） */
+	private Integer prefix;
 	private Long start;
-	/** 号段结束（含） */
 	private Long end;
 }

@@ -23,7 +23,7 @@
         </dependency>
         <dependency>
             <groupId>cn.luim</groupId>
-            <artifactId>luim-boot-starter-idgen</artifactId>
+            <artifactId>luim-boot-starter-id</artifactId>
         </dependency>
     </dependencies>
 

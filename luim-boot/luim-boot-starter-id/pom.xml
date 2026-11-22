@@ -10,7 +10,7 @@
         <artifactId>luim-boot</artifactId>
         <version>${revision}</version>
     </parent>
-    <artifactId>luim-boot-starter-idgen</artifactId>
+    <artifactId>luim-boot-starter-id</artifactId>
 
     <dependencies>
         <dependency>
