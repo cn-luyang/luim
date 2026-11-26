@@ -19,7 +19,7 @@
         </dependency>
         <dependency>
             <groupId>cn.luim</groupId>
-            <artifactId>luim-boot-starter-dubbo</artifactId>
+            <artifactId>luim-framework-starter-dubbo</artifactId>
         </dependency>
     </dependencies>
 </project>
