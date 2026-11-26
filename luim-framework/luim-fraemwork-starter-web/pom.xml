@@ -7,10 +7,10 @@
 
     <parent>
         <groupId>cn.luim</groupId>
-        <artifactId>luim-boot</artifactId>
+        <artifactId>luim-framework</artifactId>
         <version>${revision}</version>
     </parent>
-    <artifactId>luim-boot-starter-web</artifactId>
+    <artifactId>luim-fraemwork-starter-web</artifactId>
 
     <dependencies>
         <dependency>

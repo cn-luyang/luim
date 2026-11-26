@@ -11,15 +11,15 @@
         <version>${revision}</version>
     </parent>
     <packaging>pom</packaging>
-    <artifactId>luim-boot</artifactId>
+    <artifactId>luim-framework</artifactId>
 
     <modules>
-        <module>luim-boot-starter-base</module>
-        <module>luim-boot-starter-dubbo</module>
-        <module>luim-boot-starter-id</module>
-        <module>luim-boot-starter-mybatis</module>
-        <module>luim-boot-starter-redisson</module>
-        <module>luim-boot-starter-security</module>
-        <module>luim-boot-starter-web</module>
+        <module>luim-framework-starter-base</module>
+        <module>luim-framework-starter-dubbo</module>
+        <module>luim-framework-starter-id</module>
+        <module>luim-framework-starter-mybatis</module>
+        <module>luim-framework-starter-redisson</module>
+        <module>luim-framework-starter-security</module>
+        <module>luim-fraemwork-starter-web</module>
     </modules>
 </project>

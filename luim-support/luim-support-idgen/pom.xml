@@ -15,15 +15,15 @@
     <dependencies>
         <dependency>
             <groupId>cn.luim</groupId>
-            <artifactId>luim-boot-starter-web</artifactId>
+            <artifactId>luim-fraemwork-starter-web</artifactId>
         </dependency>
         <dependency>
             <groupId>cn.luim</groupId>
-            <artifactId>luim-boot-starter-mybatis</artifactId>
+            <artifactId>luim-framework-starter-mybatis</artifactId>
         </dependency>
         <dependency>
             <groupId>cn.luim</groupId>
-            <artifactId>luim-boot-starter-id</artifactId>
+            <artifactId>luim-framework-starter-id</artifactId>
         </dependency>
     </dependencies>
 

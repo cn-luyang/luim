@@ -7,19 +7,19 @@
 
     <parent>
         <groupId>cn.luim</groupId>
-        <artifactId>luim-boot</artifactId>
+        <artifactId>luim-framework</artifactId>
         <version>${revision}</version>
     </parent>
-    <artifactId>luim-boot-starter-redisson</artifactId>
+    <artifactId>luim-framework-starter-id</artifactId>
 
     <dependencies>
         <dependency>
-            <groupId>cn.luim</groupId>
-            <artifactId>luim-boot-starter-base</artifactId>
+            <groupId>org.projectlombok</groupId>
+            <artifactId>lombok</artifactId>
         </dependency>
         <dependency>
-            <groupId>org.redisson</groupId>
-            <artifactId>redisson-spring-boot-starter</artifactId>
+            <groupId>cn.luim</groupId>
+            <artifactId>luim-boot-starter-dubbo</artifactId>
         </dependency>
     </dependencies>
 </project>

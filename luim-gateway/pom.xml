@@ -14,7 +14,7 @@
     <artifactId>luim-gateway</artifactId>
 
     <modules>
-        <module>luim-gateway-ingress</module>
-        <module>luim-gateway-socket</module>
+        <module>luim-gateway-api</module>
+        <module>luim-gateway-websocket</module>
     </modules>
 </project>

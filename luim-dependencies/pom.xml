@@ -6,7 +6,7 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>cn.luim</groupId>
-    <artifactId>dependencies</artifactId>
+    <artifactId>luim-dependencies</artifactId>
     <version>${revision}</version>
     <packaging>pom</packaging>
 
@@ -108,37 +108,37 @@
 
             <dependency>
                 <groupId>cn.luim</groupId>
-                <artifactId>luim-boot-starter-base</artifactId>
+                <artifactId>luim-framework-starter-base</artifactId>
                 <version>${revision}</version>
             </dependency>
             <dependency>
                 <groupId>cn.luim</groupId>
-                <artifactId>luim-boot-starter-dubbo</artifactId>
+                <artifactId>luim-framework-starter-dubbo</artifactId>
                 <version>${revision}</version>
             </dependency>
             <dependency>
                 <groupId>cn.luim</groupId>
-                <artifactId>luim-boot-starter-id</artifactId>
+                <artifactId>luim-framework-starter-id</artifactId>
                 <version>${revision}</version>
             </dependency>
             <dependency>
                 <groupId>cn.luim</groupId>
-                <artifactId>luim-boot-starter-mybatis</artifactId>
+                <artifactId>luim-framework-starter-mybatis</artifactId>
                 <version>${revision}</version>
             </dependency>
             <dependency>
                 <groupId>cn.luim</groupId>
-                <artifactId>luim-boot-starter-redisson</artifactId>
+                <artifactId>luim-framework-starter-redisson</artifactId>
                 <version>${revision}</version>
             </dependency>
             <dependency>
                 <groupId>cn.luim</groupId>
-                <artifactId>luim-boot-starter-security</artifactId>
+                <artifactId>luim-framework-starter-security</artifactId>
                 <version>${revision}</version>
             </dependency>
             <dependency>
                 <groupId>cn.luim</groupId>
-                <artifactId>luim-boot-starter-web</artifactId>
+                <artifactId>luim-fraemwork-starter-web</artifactId>
                 <version>${revision}</version>
             </dependency>
         </dependencies>
@@ -174,4 +174,3 @@
         </plugins>
     </build>
 </project>
-

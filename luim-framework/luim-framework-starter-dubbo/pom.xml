@@ -7,19 +7,23 @@
 
     <parent>
         <groupId>cn.luim</groupId>
-        <artifactId>luim-boot</artifactId>
+        <artifactId>luim-framework</artifactId>
         <version>${revision}</version>
     </parent>
-    <artifactId>luim-boot-starter-id</artifactId>
+    <artifactId>luim-framework-starter-dubbo</artifactId>
 
     <dependencies>
         <dependency>
-            <groupId>org.projectlombok</groupId>
-            <artifactId>lombok</artifactId>
+            <groupId>cn.luim</groupId>
+            <artifactId>luim-boot-starter-base</artifactId>
         </dependency>
         <dependency>
-            <groupId>cn.luim</groupId>
-            <artifactId>luim-boot-starter-dubbo</artifactId>
+            <groupId>org.apache.dubbo</groupId>
+            <artifactId>dubbo-spring-boot-starter</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.springframework</groupId>
+            <artifactId>spring-web</artifactId>
         </dependency>
     </dependencies>
 </project>
