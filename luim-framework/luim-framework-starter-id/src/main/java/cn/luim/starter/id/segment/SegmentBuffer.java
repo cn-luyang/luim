@@ -1,9 +1,9 @@
-package cn.luim.boot.starter.id.segment;
+package cn.luim.starter.id.segment;
 
 import cn.luim.boot.starter.base.model.Result;
 import cn.luim.boot.starter.base.utils.id.IdUtil;
-import cn.luim.boot.starter.id.dubbo.IdGenRpcService;
-import cn.luim.boot.starter.id.dubbo.response.GetSegmentResponse;
+import cn.luim.starter.id.dubbo.IdGenRpcService;
+import cn.luim.starter.id.dubbo.response.GetSegmentResponse;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 

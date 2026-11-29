@@ -1,8 +1,8 @@
 package cn.luim.support.idgen.remote;
 
 import cn.luim.boot.starter.base.model.Result;
-import cn.luim.boot.starter.id.dubbo.IdGenRpcService;
-import cn.luim.boot.starter.id.dubbo.response.GetSegmentResponse;
+import cn.luim.starter.id.dubbo.IdGenRpcService;
+import cn.luim.starter.id.dubbo.response.GetSegmentResponse;
 import cn.luim.support.idgen.service.SegmentAllocService;
 import lombok.RequiredArgsConstructor;
 import org.apache.dubbo.config.annotation.DubboService;

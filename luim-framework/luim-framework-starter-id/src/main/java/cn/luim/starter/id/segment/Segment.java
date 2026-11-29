@@ -1,4 +1,4 @@
-package cn.luim.boot.starter.id.segment;
+package cn.luim.starter.id.segment;
 
 import java.util.concurrent.atomic.AtomicLong;
 

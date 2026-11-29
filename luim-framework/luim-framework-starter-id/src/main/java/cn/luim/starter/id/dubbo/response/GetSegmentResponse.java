@@ -1,4 +1,4 @@
-package cn.luim.boot.starter.id.dubbo.response;
+package cn.luim.starter.id.dubbo.response;
 
 import lombok.Getter;
 import lombok.Setter;
