@@ -1,7 +1,7 @@
 package cn.luim.platform.uaa.service.impl;
 
-import cn.luim.boot.starter.base.utils.StringUtil;
-import cn.luim.boot.starter.base.utils.id.IdUtil;
+import cn.luim.framework.starter.base.utils.StringUtil;
+import cn.luim.framework.starter.base.utils.id.IdUtil;
 import cn.luim.platform.uaa.common.enums.ErrorCode;
 import cn.luim.platform.uaa.controller.request.ClientCreateRequest;
 import cn.luim.platform.uaa.controller.response.ClientCreateResponse;

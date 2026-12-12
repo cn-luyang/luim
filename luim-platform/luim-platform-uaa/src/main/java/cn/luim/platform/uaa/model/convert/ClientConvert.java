@@ -1,6 +1,6 @@
 package cn.luim.platform.uaa.model.convert;
 
-import cn.luim.boot.starter.base.utils.id.IdUtil;
+import cn.luim.framework.starter.base.utils.id.IdUtil;
 import cn.luim.platform.uaa.controller.request.ClientCreateRequest;
 import cn.luim.platform.uaa.mapper.entity.ClientDO;
 import cn.luim.platform.uaa.model.dto.ClientDetailDTO;

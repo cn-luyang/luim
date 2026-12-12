@@ -1,7 +1,7 @@
 package cn.luim.platform.uac.repository;
 
-import cn.luim.boot.starter.base.utils.ObjectUtil;
-import cn.luim.boot.starter.redisson.helper.RedissonHelper;
+import cn.luim.framework.starter.base.utils.ObjectUtil;
+import cn.luim.framework.starter.redisson.helper.RedissonHelper;
 import cn.luim.platform.uac.common.constant.DeptConstant;
 import cn.luim.platform.uac.mapper.DeptMapper;
 import cn.luim.platform.uac.mapper.entity.DeptDO;

@@ -1,2 +1,2 @@
-userContextConsumerFilter=cn.luim.boot.starter.security.filter.UserContextConsumerFilter
-userContextProviderFilter=cn.luim.boot.starter.security.filter.UserContextProviderFilter
+userContextConsumerFilter=cn.luim.framework.starter.security.filter.UserContextConsumerFilter
+userContextProviderFilter=cn.luim.framework.starter.security.filter.UserContextProviderFilter

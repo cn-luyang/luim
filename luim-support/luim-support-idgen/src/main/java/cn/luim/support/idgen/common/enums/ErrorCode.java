@@ -1,6 +1,6 @@
 package cn.luim.support.idgen.common.enums;
 
-import cn.luim.boot.starter.base.exception.ExceptionAssert;
+import cn.luim.framework.starter.base.exception.ExceptionAssert;
 import lombok.AccessLevel;
 import lombok.AllArgsConstructor;
 import lombok.Getter;

@@ -1,7 +1,7 @@
 package cn.luim.platform.uaa.model.convert;
 
-import cn.luim.boot.starter.base.enums.IBaseEnum;
-import cn.luim.boot.starter.base.utils.json.JsonUtil;
+import cn.luim.framework.starter.base.enums.IBaseEnum;
+import cn.luim.framework.starter.base.utils.json.JsonUtil;
 import cn.luim.platform.api.uac.enums.AccountType;
 import cn.luim.platform.api.uac.model.request.AccountAuthRequest;
 import cn.luim.platform.api.uac.model.response.GetUserInfoResponse;

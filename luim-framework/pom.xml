@@ -20,6 +20,6 @@
         <module>luim-framework-starter-mybatis</module>
         <module>luim-framework-starter-redisson</module>
         <module>luim-framework-starter-security</module>
-        <module>luim-fraemwork-starter-web</module>
+        <module>luim-framework-starter-web</module>
     </modules>
 </project>

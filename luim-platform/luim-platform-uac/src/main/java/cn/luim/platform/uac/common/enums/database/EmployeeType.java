@@ -1,6 +1,6 @@
 package cn.luim.platform.uac.common.enums.database;
 
-import cn.luim.boot.starter.base.enums.IBaseEnum;
+import cn.luim.framework.starter.base.enums.IBaseEnum;
 import com.baomidou.mybatisplus.annotation.EnumValue;
 import lombok.AccessLevel;
 import lombok.AllArgsConstructor;

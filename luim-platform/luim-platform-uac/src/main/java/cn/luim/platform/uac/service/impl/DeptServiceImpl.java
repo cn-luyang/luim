@@ -1,9 +1,9 @@
 package cn.luim.platform.uac.service.impl;
 
-import cn.luim.boot.starter.base.utils.ObjectUtil;
-import cn.luim.boot.starter.base.utils.StringUtil;
-import cn.luim.boot.starter.base.utils.constant.StringPool;
-import cn.luim.boot.starter.mybatis.enums.StatusEnum;
+import cn.luim.framework.starter.base.utils.ObjectUtil;
+import cn.luim.framework.starter.base.utils.StringUtil;
+import cn.luim.framework.starter.base.utils.constant.StringPool;
+import cn.luim.framework.starter.mybatis.enums.StatusEnum;
 import cn.luim.platform.uac.common.constant.DeptConstant;
 import cn.luim.platform.uac.common.convert.DeptConvert;
 import cn.luim.platform.uac.common.enums.ErrorCode;

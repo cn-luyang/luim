@@ -1,6 +1,6 @@
 package cn.luim.support.idgen.service.impl;
 
-import cn.luim.boot.starter.base.utils.StringUtil;
+import cn.luim.framework.starter.base.utils.StringUtil;
 import cn.luim.support.idgen.mapper.entity.SegmentAllocDO;
 import cn.luim.support.idgen.repository.SegmentAllocRepository;
 import cn.luim.support.idgen.service.SegmentAllocService;

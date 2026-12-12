@@ -1,7 +1,7 @@
 package cn.luim.platform.uaa.common.utils;
 
-import cn.luim.boot.starter.base.utils.constant.StringPool;
-import cn.luim.boot.starter.base.utils.id.IdUtil;
+import cn.luim.framework.starter.base.utils.constant.StringPool;
+import cn.luim.framework.starter.base.utils.id.IdUtil;
 import lombok.AccessLevel;
 import lombok.AllArgsConstructor;
 import lombok.Getter;

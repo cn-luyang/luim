@@ -1,7 +1,7 @@
 package cn.luim.platform.uac.controller;
 
-import cn.luim.boot.starter.base.model.Result;
-import cn.luim.boot.starter.security.annotation.Anonymous;
+import cn.luim.framework.starter.base.model.Result;
+import cn.luim.framework.starter.security.annotation.Anonymous;
 import cn.luim.platform.uac.controller.request.CreateUserRequest;
 import cn.luim.platform.uac.controller.response.CreateUserResponse;
 import cn.luim.platform.uac.service.UserService;

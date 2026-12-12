@@ -1,8 +1,8 @@
 //package cn.luim.platform.uac.remote;
 //
-//import cn.luim.boot.starter.base.enums.ResultEnum;
-//import cn.luim.boot.starter.base.model.Result;
-//import cn.luim.boot.starter.base.utils.ObjectUtil;
+//import cn.luim.framework.starter.base.enums.ResultEnum;
+//import cn.luim.framework.starter.base.model.Result;
+//import cn.luim.framework.starter.base.utils.ObjectUtil;
 //import cn.luim.platform.api.uac.AccountRpcService;
 //import cn.luim.platform.api.uac.model.request.AccountAuthRequest;
 //import cn.luim.platform.uac.service.AccountService;

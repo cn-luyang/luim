@@ -1,6 +1,6 @@
 package cn.luim.platform.api.uac;
 
-import cn.luim.boot.starter.base.model.Result;
+import cn.luim.framework.starter.base.model.Result;
 import cn.luim.platform.api.uac.model.request.AccountAuthRequest;
 
 public interface AccountRpcService {

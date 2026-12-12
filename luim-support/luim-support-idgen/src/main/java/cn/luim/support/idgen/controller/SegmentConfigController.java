@@ -1,6 +1,6 @@
 package cn.luim.support.idgen.controller;
 
-import cn.luim.boot.starter.base.model.Result;
+import cn.luim.framework.starter.base.model.Result;
 import cn.luim.support.idgen.controller.request.SegmentConfigCreateRequest;
 import cn.luim.support.idgen.service.SegmentConfigService;
 import jakarta.validation.Valid;

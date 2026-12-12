@@ -1,7 +1,7 @@
 package cn.luim.platform.uaa.controller;
 
-import cn.luim.boot.starter.base.model.Result;
-import cn.luim.boot.starter.security.annotation.Anonymous;
+import cn.luim.framework.starter.base.model.Result;
+import cn.luim.framework.starter.security.annotation.Anonymous;
 import cn.luim.platform.uaa.model.command.UserLoginCommand;
 import cn.luim.platform.uaa.model.dto.UserLoginDTO;
 import cn.luim.platform.uaa.service.AuthService;

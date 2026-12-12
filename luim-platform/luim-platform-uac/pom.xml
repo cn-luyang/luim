@@ -23,7 +23,7 @@
         </dependency>
         <dependency>
             <groupId>cn.luim</groupId>
-            <artifactId>luim-fraemwork-starter-web</artifactId>
+            <artifactId>luim-framework-starter-web</artifactId>
         </dependency>
         <dependency>
             <groupId>cn.luim</groupId>

@@ -1,9 +1,9 @@
 //package cn.luim.platform.uac.remote;
 //
-//import cn.luim.boot.starter.base.enums.ResultEnum;
-//import cn.luim.boot.starter.base.model.Result;
-//import cn.luim.boot.starter.base.utils.ObjectUtil;
-//import cn.luim.boot.starter.base.utils.StringUtil;
+//import cn.luim.framework.starter.base.enums.ResultEnum;
+//import cn.luim.framework.starter.base.model.Result;
+//import cn.luim.framework.starter.base.utils.ObjectUtil;
+//import cn.luim.framework.starter.base.utils.StringUtil;
 //import cn.luim.platform.api.uac.UserRpcService;
 //import cn.luim.platform.api.uac.model.response.GetUserInfoResponse;
 //import cn.luim.platform.uac.common.convert.UserConvert;

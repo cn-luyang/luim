@@ -1,2 +1,2 @@
-cn.luim.boot.starter.security.config.CustomSecurityAutoConfiguration
-cn.luim.boot.starter.security.config.CustomWebSecurityAutoConfiguration
+cn.luim.framework.starter.security.config.CustomSecurityAutoConfiguration
+cn.luim.framework.starter.security.config.CustomWebSecurityAutoConfiguration

@@ -1,6 +1,6 @@
 package cn.luim.platform.uac.common.convert;
 
-import cn.luim.boot.starter.base.enums.IBaseEnum;
+import cn.luim.framework.starter.base.enums.IBaseEnum;
 import cn.luim.platform.uac.common.enums.database.EmployeeType;
 import cn.luim.platform.uac.mapper.entity.EmployeeDO;
 import cn.luim.platform.uac.service.command.CreateEmployeeCommand;

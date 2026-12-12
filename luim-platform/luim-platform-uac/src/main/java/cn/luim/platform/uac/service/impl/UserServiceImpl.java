@@ -1,7 +1,7 @@
 package cn.luim.platform.uac.service.impl;
 
-import cn.luim.boot.starter.base.utils.ObjectUtil;
-import cn.luim.boot.starter.base.utils.StringUtil;
+import cn.luim.framework.starter.base.utils.ObjectUtil;
+import cn.luim.framework.starter.base.utils.StringUtil;
 import cn.luim.platform.uac.common.convert.UserConvert;
 import cn.luim.platform.uac.common.enums.ErrorCode;
 import cn.luim.platform.uac.common.enums.database.UserType;

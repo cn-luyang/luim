@@ -1,6 +1,6 @@
 package cn.luim.platform.uaa.service.impl;
 
-import cn.luim.boot.starter.base.utils.ObjectUtil;
+import cn.luim.framework.starter.base.utils.ObjectUtil;
 import cn.luim.platform.uaa.mapper.entity.TokenDO;
 import cn.luim.platform.uaa.model.command.CreateUserTokenCommand;
 import cn.luim.platform.uaa.model.convert.TokenConvert;

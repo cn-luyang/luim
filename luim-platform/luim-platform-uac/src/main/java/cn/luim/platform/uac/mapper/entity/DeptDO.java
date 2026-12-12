@@ -1,6 +1,6 @@
 package cn.luim.platform.uac.mapper.entity;
 
-import cn.luim.boot.starter.mybatis.enums.StatusEnum;
+import cn.luim.framework.starter.mybatis.enums.StatusEnum;
 import com.baomidou.mybatisplus.annotation.TableId;
 import com.baomidou.mybatisplus.annotation.TableName;
 import lombok.Getter;

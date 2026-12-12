@@ -1,6 +1,6 @@
 package cn.luim.platform.uaa.repository;
 
-import cn.luim.boot.starter.base.utils.ObjectUtil;
+import cn.luim.framework.starter.base.utils.ObjectUtil;
 import cn.luim.platform.uaa.mapper.ClientMapper;
 import cn.luim.platform.uaa.mapper.entity.ClientDO;
 import com.baomidou.mybatisplus.spring.service.impl.ServiceImpl;
