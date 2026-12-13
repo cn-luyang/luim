@@ -1,6 +1,7 @@
 package cn.luim.framework.starter.base.utils;
 
 import cn.luim.framework.starter.base.exception.UtilException;
+import org.apache.commons.lang3.math.NumberUtils;
 import org.jspecify.annotations.NonNull;
 import org.springframework.beans.BeansException;
 import org.springframework.beans.factory.ListableBeanFactory;
@@ -90,5 +91,66 @@ public class SpringUtil implements BeanFactoryPostProcessor, ApplicationContextA
 	 */
 	public static <T> T getBean(Class<T> clazz) {
 		return getBeanFactory().getBean(clazz);
+	}
+
+	public static String getProperty(String key) {
+		if (null == applicationContext) {
+			return null;
+		}
+		return applicationContext.getEnvironment().getProperty(key);
+	}
+
+	public static String getApplicationName() {
+		return getProperty("spring.application.name");
+	}
+
+	/**
+	 * 获取当前的环境配置，无配置返回null
+	 *
+	 * @return 当前的环境配置
+	 */
+	public static String[] getActiveProfiles() {
+		if (null == applicationContext) {
+			return null;
+		}
+		return applicationContext.getEnvironment().getActiveProfiles();
+	}
+
+	/**
+	 * 获取当前的环境配置，当有多个环境配置时，只获取第一个
+	 *
+	 * @return 当前的环境配置
+	 */
+	public static String getActiveProfile() {
+		final String[] activeProfiles = getActiveProfiles();
+		return ArrayUtil.isNotEmpty(activeProfiles) ? activeProfiles[0] : null;
+	}
+
+	public static String getActiveProfile(String defaultProfile) {
+		final String[] activeProfiles = getActiveProfiles();
+		if (ArrayUtil.isEmpty(activeProfiles)) {
+			return defaultProfile;
+		}
+
+		return activeProfiles[0];
+	}
+
+	/**
+	 * 获取当前服务真实监听端口
+	 * <p>
+	 * 优先读取 Web 容器已绑定的 local.server.port（适配 server.port=0 随机端口），其次依次兜底 server.port 与 dubbo.protocol.port
+	 *
+	 * @param defaultPort 未获取到有效正整数端口时的默认值
+	 * @return 端口字符串
+	 */
+	public static String getServerPort(String defaultPort) {
+		String[] keys = {"local.server.port", "server.port", "dubbo.protocol.port"};
+		for (String key : keys) {
+			int port = NumberUtils.toInt(getProperty(key), 0);
+			if (port > 0) {
+				return Integer.toString(port);
+			}
+		}
+		return defaultPort;
 	}
 }

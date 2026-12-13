@@ -1,0 +1,11 @@
+luim:
+  id:
+    snowflake:
+      epoch: 1704067200000
+      timestamp-bits: 40
+      worker-id-bits: 12
+      sequence-bits: 10
+      namespace: luim:id:worker
+      lease-ttl: 60s
+      renew-interval: 20s
+      cooldown: 10s

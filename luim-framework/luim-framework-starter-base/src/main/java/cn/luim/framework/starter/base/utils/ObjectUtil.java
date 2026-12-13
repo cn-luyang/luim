@@ -57,4 +57,8 @@ public class ObjectUtil {
 	public static <T> T defaultIfNull(final T object, final T defaultValue) {
 		return isNull(object) ? defaultValue : object;
 	}
+
+	public static boolean hasNull(Object... obs) {
+		return ArrayUtil.hasNull(obs);
+	}
 }

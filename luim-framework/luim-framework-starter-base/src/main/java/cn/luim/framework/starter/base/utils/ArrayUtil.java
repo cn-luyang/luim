@@ -21,4 +21,19 @@ public class ArrayUtil {
 	public static <T> boolean isEmpty(final T[] array) {
 		return ArrayUtils.isEmpty(array);
 	}
+
+	public static <T> boolean hasNull(T... array) {
+		if (ArrayUtils.isNotEmpty(array)) {
+			for (T element : array) {
+				if (ObjectUtil.isNull(element)) {
+					return true;
+				}
+			}
+		}
+		return array == null;
+	}
+
+	public static <T> boolean isNotEmpty(T[] array) {
+		return ArrayUtils.isNotEmpty(array);
+	}
 }

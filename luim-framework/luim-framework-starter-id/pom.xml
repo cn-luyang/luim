@@ -21,6 +21,11 @@
             <groupId>cn.luim</groupId>
             <artifactId>luim-framework-starter-dubbo</artifactId>
         </dependency>
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-autoconfigure</artifactId>
+            <optional>true</optional>
+        </dependency>
     </dependencies>
 </project>
 

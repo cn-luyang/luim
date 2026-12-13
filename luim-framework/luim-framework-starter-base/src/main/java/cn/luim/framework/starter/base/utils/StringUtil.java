@@ -3,6 +3,7 @@ package cn.luim.framework.starter.base.utils;
 import lombok.experimental.UtilityClass;
 import org.apache.commons.lang3.StringUtils;
 import org.apache.commons.lang3.Strings;
+import org.slf4j.helpers.MessageFormatter;
 
 /**
  * 字符串工具类
@@ -96,14 +97,17 @@ public class StringUtil {
 	}
 
 	/**
-	 * 格式化文本
+	 * 格式化文本，使用 {@code {}} 作为占位符
 	 *
 	 * @param str  包含占位符的字符序列
 	 * @param args 格式化参数
 	 * @return 格式化后的字符串
 	 */
 	public static String format(String str, Object... args) {
-		return String.format(str, args);
+		if (isBlank(str) || ArrayUtil.isEmpty(args)) {
+			return str;
+		}
+		return MessageFormatter.basicArrayFormat(str, args);
 	}
 
 	public static boolean equals(String str1, String str2) {
