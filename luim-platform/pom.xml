@@ -15,7 +15,7 @@
 
     <modules>
         <module>luim-platform-api-uac</module>
-        <module>luim-platform-uaa</module>
-        <module>luim-platform-uac</module>
+        <module>luim-platform-server-uaa</module>
+        <module>luim-platform-server-uac</module>
     </modules>
 </project>
