@@ -9,7 +9,7 @@ import cn.luim.framework.starter.base.utils.RuntimeUtil;
 import cn.luim.framework.starter.base.utils.SpringUtil;
 import cn.luim.framework.starter.base.utils.constant.StringPool;
 import cn.luim.framework.starter.id.dubbo.snowflake.SnowflakeRpcService;
-import cn.luim.framework.starter.id.dubbo.snowflake.response.ApplyWorkerIdResponse;
+import cn.luim.framework.starter.id.dubbo.snowflake.beans.ApplyWorkerIdDTO;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -55,16 +55,16 @@ public class SnowflakeWorkerManager {
 	 * @return 合法的机器标识与位宽配置响应
 	 * @throws IllegalStateException 远程调用失败或服务端返回配置不完整时抛出
 	 */
-	private ApplyWorkerIdResponse applyWorkerId(String instanceId) {
+	private ApplyWorkerIdDTO applyWorkerId(String instanceId) {
 
 		logger.info("进入 [applyWorkerId] 方法 | instanceId: {}", instanceId);
 		AssertUtil.notBlank(instanceId, "instanceId 不能为空");
 
 		logger.info("[RPC-请求] 申请 WorkerId | instanceId: {}", instanceId);
-		Result<ApplyWorkerIdResponse> result = snowflakeRpcService.applyWorkerId(instanceId);
+		Result<ApplyWorkerIdDTO> result = snowflakeRpcService.applyWorkerId(instanceId);
 		logger.info("[RPC-响应] 申请 WorkerId | result: {}", result);
 
-		ApplyWorkerIdResponse data = ResultOps.ofNullable(result)
+		ApplyWorkerIdDTO data = ResultOps.ofNullable(result)
 			.requireNonNull("申请 WorkerId 响应为空")
 			.requireSuccess(r -> new BusinessException(r.getCode(), "申请 WorkerId 失败: " + r.getMessage()))
 			.requireData("申请 WorkerId 数据为空")

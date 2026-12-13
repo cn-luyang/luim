@@ -1,4 +1,4 @@
-package cn.luim.framework.starter.id.dubbo.snowflake.response;
+package cn.luim.framework.starter.id.dubbo.snowflake.beans;
 
 import cn.luim.framework.starter.base.utils.ObjectUtil;
 import lombok.Getter;
@@ -14,7 +14,7 @@ import java.io.Serializable;
  */
 @Getter
 @Setter
-public class ApplyWorkerIdRpcResponse implements Serializable {
+public class ApplyWorkerIdDTO implements Serializable {
 
 	@Serial
 	private static final long serialVersionUID = 1L;

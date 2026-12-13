@@ -1,12 +1,5 @@
 package cn.luim.framework.starter.id.snowflake;
 
-import cn.luim.framework.starter.id.dubbo.snowflake.response.AllocateWorkerResponse;
-import org.slf4j.Logger;
-import org.slf4j.LoggerFactory;
-
-import java.util.concurrent.ThreadLocalRandom;
-import java.util.concurrent.locks.LockSupport;
-
 /**
  * 雪花算法分布式 ID 生成器（线程安全）
  * <p>

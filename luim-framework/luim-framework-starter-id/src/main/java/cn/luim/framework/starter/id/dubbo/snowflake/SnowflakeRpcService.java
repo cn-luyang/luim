@@ -1,7 +1,7 @@
 package cn.luim.framework.starter.id.dubbo.snowflake;
 
 import cn.luim.framework.starter.base.model.Result;
-import cn.luim.framework.starter.id.dubbo.snowflake.response.ApplyWorkerIdResponse;
+import cn.luim.framework.starter.id.dubbo.snowflake.beans.ApplyWorkerIdDTO;
 
 /**
  * 雪花算法相关 RPC 服务接口
@@ -16,5 +16,5 @@ public interface SnowflakeRpcService {
 	 * @param instanceId 实例 ID
 	 * @return 包含机器标识、位宽配置与租约参数的响应
 	 */
-	Result<ApplyWorkerIdResponse> applyWorkerId(String instanceId);
+	Result<ApplyWorkerIdDTO> applyWorkerId(String instanceId);
 }
