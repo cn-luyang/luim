@@ -1,4 +1,4 @@
-package cn.luim.infra.server.id.beans.bo;
+package cn.luim.infra.server.id.beans.biz.bo;
 
 import lombok.Getter;
 import lombok.Setter;

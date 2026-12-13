@@ -1,7 +1,7 @@
 package cn.luim.infra.server.id.service.impl;
 
 import cn.luim.framework.starter.base.utils.AssertUtil;
-import cn.luim.infra.server.id.beans.bo.ApplyWorkerIdBO;
+import cn.luim.infra.server.id.beans.biz.bo.ApplyWorkerIdBO;
 import cn.luim.infra.server.id.config.SnowflakeProperties;
 import cn.luim.infra.server.id.repository.SnowflakeRepository;
 import cn.luim.infra.server.id.service.SnowflakeService;

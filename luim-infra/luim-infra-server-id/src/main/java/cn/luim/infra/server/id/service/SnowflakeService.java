@@ -1,6 +1,6 @@
 package cn.luim.infra.server.id.service;
 
-import cn.luim.infra.server.id.beans.bo.ApplyWorkerIdBO;
+import cn.luim.infra.server.id.beans.biz.bo.ApplyWorkerIdBO;
 
 /**
  * 雪花算法相关业务接口
