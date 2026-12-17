@@ -29,8 +29,8 @@
     <modules>
         <module>luim-dependencies</module>
         <module>luim-framework</module>
+        <module>luim-im</module>
         <module>luim-infra</module>
-        <module>luim-gateway</module>
         <module>luim-platform</module>
     </modules>
 
