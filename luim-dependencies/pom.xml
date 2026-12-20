@@ -24,6 +24,8 @@
 
         <redisson-spring-boot-starter.version>4.6.1</redisson-spring-boot-starter.version>
 
+        <jetcd.version>0.8.8</jetcd.version>
+        <curator.version>5.7.1</curator.version>
         <uuidv7.version>1.1.0</uuidv7.version>
         <mapstruct.version>1.6.3</mapstruct.version>
         <mysql-connector-j.version>9.7.0</mysql-connector-j.version>
@@ -80,6 +82,28 @@
                 <groupId>org.redisson</groupId>
                 <artifactId>redisson-spring-boot-starter</artifactId>
                 <version>${redisson-spring-boot-starter.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>org.apache.curator</groupId>
+                <artifactId>curator-recipes</artifactId>
+                <version>${curator.version}</version>
+                <exclusions>
+                    <!-- 排除 ZK 自带日志实现，避免与 Spring Boot Logback 产生 SLF4J 多绑定冲突 -->
+                    <exclusion>
+                        <groupId>ch.qos.logback</groupId>
+                        <artifactId>logback-classic</artifactId>
+                    </exclusion>
+                    <exclusion>
+                        <groupId>org.slf4j</groupId>
+                        <artifactId>slf4j-reload4j</artifactId>
+                    </exclusion>
+                </exclusions>
+            </dependency>
+            <dependency>
+                <groupId>io.etcd</groupId>
+                <artifactId>jetcd-core</artifactId>
+                <version>${jetcd.version}</version>
             </dependency>
 
             <dependency>

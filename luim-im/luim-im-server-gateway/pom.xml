@@ -10,7 +10,7 @@
         <artifactId>luim-im</artifactId>
         <version>${revision}</version>
     </parent>
-    <artifactId>luim-im-server-connector</artifactId>
+    <artifactId>luim-im-server-gateway</artifactId>
 
     <dependencies>
         <dependency>
