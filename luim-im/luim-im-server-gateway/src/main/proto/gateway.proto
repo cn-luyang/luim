@@ -1,0 +1,59 @@
+syntax = "proto3";
+
+package luim.im.protocol;
+
+option java_multiple_files = true;
+option java_package = "cn.luim.im.server.gateway.protocol";
+option java_outer_classname = "GatewayProto";
+
+// 网关通信指令类型
+enum CmdType {
+    // 未知指令（proto3 枚举必须从 0 开始）
+    UNKNOWN = 0;
+    // 心跳请求（客户端 -> 网关）
+    HEARTBEAT_REQUEST = 1;
+    // 心跳响应（网关 -> 客户端）
+    HEARTBEAT_RESPONSE = 2;
+    // 鉴权请求（客户端 -> 网关）
+    AUTH_REQUEST = 3;
+    // 鉴权响应（网关 -> 客户端）
+    AUTH_RESPONSE = 4;
+    // 发送消息请求（客户端 -> 网关）
+    SEND_MSG_REQUEST = 10;
+    // 发送消息确认 ACK（网关 -> 客户端）
+    SEND_MSG_ACK = 11;
+    // 下行消息推送（网关 -> 客户端）
+    PUSH_MSG = 12;
+    // 踢下线通知（网关 -> 客户端）
+    KICK_OUT = 20;
+}
+
+// 客户端 -> 网关 请求体
+message GatewayRequest {
+    // 指令类型
+    CmdType cmd = 1;
+    // 请求 ID（可选，心跳不传；用于匹配响应）
+    string request_id = 2;
+    // 业务载荷字节（心跳时为空；其他指令为对应业务对象的 Protobuf 字节）
+    bytes payload = 3;
+}
+
+// 网关 -> 客户端 响应体
+message GatewayResponse {
+    // 指令类型
+    CmdType cmd = 1;
+    // 请求 ID（响应请求时原样带回；服务端主动推送如 PUSH_MSG、KICK_OUT 时为空）
+    string request_id = 2;
+    // 响应状态码（0 表示成功，非 0 表示错误码）
+    int32 code = 3;
+    // 响应提示信息
+    string message = 4;
+    // 业务载荷字节（心跳响应时为空；其他指令为对应业务对象的 Protobuf 字节）
+    bytes payload = 5;
+}
+
+// 鉴权请求载荷（仅携带 Token，不包含登录/设备信息）
+message AuthRequest {
+    // 访问令牌
+    string token = 1;
+}

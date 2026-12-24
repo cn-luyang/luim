@@ -14,7 +14,6 @@
     <artifactId>luim-im</artifactId>
 
     <modules>
-        <module>luim-im-starter-cluster</module>
         <module>luim-im-server-gateway</module>
         <module>luim-im-server-message</module>
     </modules>
